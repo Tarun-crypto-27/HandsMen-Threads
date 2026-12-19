@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HandsMen_Order__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>HandsMen Order</label>
+    <referenceTo>HandsMen_Order__c</referenceTo>
+    <relationshipLabel>Linked Products</relationshipLabel>
+    <relationshipName>Linked_Products</relationshipName>
+    <required>false</required>
+    <type>Lookup</type>
+</CustomField>

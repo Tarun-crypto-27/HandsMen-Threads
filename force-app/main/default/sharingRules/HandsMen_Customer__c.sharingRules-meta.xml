@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<SharingRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sharingOwnerRules>
+        <fullName>Marketing_Read</fullName>
+        <accessLevel>Read</accessLevel>
+        <label>Marketing Read</label>
+        <sharedFrom>
+            <roleAndSubordinates>CEO</roleAndSubordinates>
+        </sharedFrom>
+        <sharedTo>
+            <role>Marketing</role>
+        </sharedTo>
+    </sharingOwnerRules>
+    <sharingOwnerRules>
+        <fullName>Sales_Edit</fullName>
+        <accessLevel>Edit</accessLevel>
+        <label>Sales Edit</label>
+        <sharedFrom>
+            <roleAndSubordinates>CEO</roleAndSubordinates>
+        </sharedFrom>
+        <sharedTo>
+            <role>Sales</role>
+        </sharedTo>
+    </sharingOwnerRules>
+</SharingRules>

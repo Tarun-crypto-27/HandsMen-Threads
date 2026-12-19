@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>HandsMen_Product__c</fullName>
+    <label>HandsMen Product</label>
+    <referenceTo>HandsMen_Product__c</referenceTo>
+    <relationshipLabel>Inventory Records</relationshipLabel>
+    <relationshipName>Inventory_Records</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>false</reparentableMasterDetail>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>true</writeRequiresMasterRead>
+</CustomField>

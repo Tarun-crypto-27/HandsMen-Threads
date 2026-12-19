@@ -1,0 +1,1 @@
+<html><body><p>Dear customer,</p><p>Your order {!HandsMen_Order__c.Name} has been confirmed!</p><p>Thank you for shopping with us.</p><p>HandsMen Threads Sales Team</p></body></html>

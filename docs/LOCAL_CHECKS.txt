@@ -1,0 +1,2 @@
+PASS: 87 well-formed XML files; 5 objects; 26 custom fields; 5 tabs; 4 draft flows; 3 linked alerts; 4 Apex test classes; JSON and checked references valid.
+NOT RUN: Salesforce metadata schema validation, Apex compilation/test execution, coverage, actual email, org-specific security and scheduling.

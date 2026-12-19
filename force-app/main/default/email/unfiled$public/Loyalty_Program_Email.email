@@ -1,0 +1,1 @@
+<html><body><p>Dear {!HandsMen_Customer__c.Name},</p><p>Your new loyalty status is {!HandsMen_Customer__c.Loyalty_Status__c}.</p><p>Thank you for shopping with us.</p></body></html>

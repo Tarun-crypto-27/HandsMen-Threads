@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Profile xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities>
+        <application>HandsMen_Threads</application>
+        <default>false</default>
+        <visible>true</visible>
+    </applicationVisibilities>
+    <layoutAssignments>
+        <layout>HandsMen_Customer__c-HandsMen Customer Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>HandsMen_Order__c-HandsMen Order Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>HandsMen_Product__c-HandsMen Product Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Inventory__c-Inventory Layout</layout>
+    </layoutAssignments>
+    <layoutAssignments>
+        <layout>Marketing_Campaign__c-Marketing Campaign Layout</layout>
+    </layoutAssignments>
+    <tabVisibilities>
+        <tab>HandsMen_Customer__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
+        <tab>HandsMen_Product__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
+        <tab>HandsMen_Order__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
+        <tab>Inventory__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
+        <tab>Marketing_Campaign__c</tab>
+        <visibility>DefaultOn</visibility>
+    </tabVisibilities>
+</Profile>

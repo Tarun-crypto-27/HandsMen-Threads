@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>61.0</apiVersion>
+    <decisions>
+        <name>Check_Status</name>
+        <label>Check Loyalty Status</label>
+        <locationX>176</locationX>
+        <locationY>180</locationY>
+        <defaultConnectorLabel>No Change</defaultConnectorLabel>
+        <rules>
+            <name>Changed</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Loyalty_Status__c</leftValueReference>
+                <operator>NotEqualTo</operator>
+                <rightValue>
+                    <elementReference>New_Status</elementReference>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Loyalty</targetReference>
+            </connector>
+            <label>Changed</label>
+        </rules>
+    </decisions>
+    <formulas>
+        <name>New_Status</name>
+        <dataType>String</dataType>
+        <expression>IF({!$Record.Total_Purchases__c} &gt; 1000, "Gold", IF({!$Record.Total_Purchases__c} &gt;= 500, "Silver", "Bronze"))</expression>
+    </formulas>
+    <interviewLabel>Loyalty Status Update Flow {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Loyalty Status Update Flow</label>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Update_Loyalty</name>
+        <label>Update Loyalty</label>
+        <locationX>176</locationX>
+        <locationY>300</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Loyalty_Status__c</field>
+            <value>
+                <elementReference>New_Status</elementReference>
+            </value>
+        </inputAssignments>
+        <object>HandsMen_Customer__c</object>
+    </recordUpdates>
+    <start>
+        <locationX>50</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Check_Status</targetReference>
+        </connector>
+        <object>HandsMen_Customer__c</object>
+        <schedule>
+            <frequency>Daily</frequency>
+            <startDate>2026-12-20</startDate>
+            <startTime>03:00:00.000Z</startTime>
+        </schedule>
+        <triggerType>Scheduled</triggerType>
+    </start>
+    <status>Draft</status>
+</Flow>

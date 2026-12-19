@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Email</fullName>
+    <active>true</active>
+    <errorConditionFormula>OR(ISBLANK(Email__c), NOT(REGEX(LOWER(Email__c), "^[^@ ]+@gmail[.]com$")))</errorConditionFormula>
+    <errorMessage>Please fill Correct Gmail.</errorMessage>
+</ValidationRule>

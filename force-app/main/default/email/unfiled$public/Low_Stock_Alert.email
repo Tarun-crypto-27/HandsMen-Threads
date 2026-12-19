@@ -1,0 +1,1 @@
+Inventory {!Inventory__c.Name} at {!Inventory__c.Warehouse__c} has {!Inventory__c.Stock_Quantity__c} units remaining. Please restock.
